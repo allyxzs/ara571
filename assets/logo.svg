@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="24" fill="#173f3d"/>
+  <g>
+    <rect x="28" y="62" width="184" height="116" fill="#1f6f6b" stroke="#0f3d3a" stroke-width="6"/>
+    <g fill="#14504c">
+      <rect x="48" y="62" width="10" height="116"/><rect x="76" y="62" width="10" height="116"/>
+      <rect x="104" y="62" width="10" height="116"/><rect x="132" y="62" width="10" height="116"/>
+      <rect x="160" y="62" width="10" height="116"/><rect x="188" y="62" width="10" height="116"/>
+    </g>
+    <rect x="114" y="62" width="5" height="116" fill="#d7dde0"/>
+    <rect x="122" y="62" width="5" height="116" fill="#d7dde0"/>
+    <text x="40" y="54" font-family="monospace" font-size="17" letter-spacing="3" fill="#f4ead8">ARA571</text>
+  </g>
+  <g transform="rotate(-13 168 158)">
+    <circle cx="168" cy="158" r="40" fill="#f4ead8" stroke="#b33a1e" stroke-width="4"/>
+    <circle cx="168" cy="158" r="32" fill="none" stroke="#b33a1e" stroke-width="2"/>
+    <text x="168" y="150" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="12" fill="#b33a1e">SELO</text>
+    <text x="168" y="166" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="11" fill="#b33a1e">ADUANEIRO</text>
+    <text x="168" y="182" text-anchor="middle" font-size="15" fill="#b33a1e">⚓</text>
+  </g>
+</svg>
